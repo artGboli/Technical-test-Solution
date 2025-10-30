@@ -17,9 +17,12 @@
   "dependencies": {
     "@faker-js/faker": "^8.4.1",
     "@scalar/express-api-reference": "^0.8.21",
+    "axios": "^1.13.1",
+    "csv-writer": "^1.6.0",
+    "dayjs": "^1.11.18",
+    "dotenv": "^17.2.3",
     "express": "^4.19.2",
-    "js-yaml": "^4.1.0"
-  },
-  "devDependencies": {
+    "js-yaml": "^4.1.0",
+    "ssh2-sftp-client": "^12.0.1"
   }
 }
